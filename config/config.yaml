@@ -1,0 +1,24 @@
+# Template de configuration Hermes Desktop
+# Copier et adapter selon l'environnement
+
+# Mode de connexion
+# "ssh" = tunnel SSH (recommandé)
+# "remote" = API key directe
+ssh_tunnel:
+  host: 185.237.252.142
+  port: 22
+  username: root
+  private_key_path: "~/.ssh/id_ed25519"
+  remote_port: 8642
+
+api_key:
+  url: "http://185.237.252.142:8642"
+  key: ""  # À remplir si mode API key
+
+appearance:
+  theme: dark  # system, light, dark
+  language: french  # english, french
+
+network:
+  force_ipv4: true
+  proxy: ""  # socks5://127.0.0.1:1080 ou http://proxy:8080
